@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - MiniCart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🛒 MiniCart</h1>
+    <nav id="navbar"></nav>
+  </header>
+
+  <section class="products">
+    <div class="product">
+      <img src="images/laptop.jpg" alt="Laptop">
+      <h3>Laptop</h3>
+      <p>Price: ₹50,000</p>
+      <button onclick="addToCart('Laptop', 50000)">Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="images/phone.jpg" alt="Smartphone">
+      <h3>Smartphone</h3>
+      <p>Price: ₹25,000</p>
+      <button onclick="addToCart('Smartphone', 25000)">Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="images/headphones.jpg" alt="Headphones">
+      <h3>Headphones</h3>
+      <p>Price: ₹3,000</p>
+      <button onclick="addToCart('Headphones', 3000)">Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="images/watch.jpg" alt="Smart Watch">
+      <h3>Smart Watch</h3>
+      <p>Price: ₹5,000</p>
+      <button onclick="addToCart('Smart Watch', 5000)">Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="images/bangle.jpg" alt="Bangle">
+      <h3>Traditional Bangle</h3>
+      <p>Price: ₹100</p>
+      <button onclick="addToCart('Traditional Bangle', 100)">Add to Cart</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 MiniCart. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

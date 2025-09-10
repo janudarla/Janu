@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - MiniCart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🛒 MiniCart</h1>
+    <nav id="navbar"></nav>
+  </header>
+
+  <section class="checkout-container">
+    <h2>Checkout</h2>
+    <div id="order-summary"></div>
+    <form id="checkout-form" onsubmit="placeOrder(event)">
+      <h3>Shipping Address</h3>
+      <input type="text" id="address" placeholder="Enter your address" required>
+      <button type="submit">Place Order</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 MiniCart. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
